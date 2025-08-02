@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografía: La Maravilla de la Reproducción Asexual</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F5F5DC;
+            color: #333333;
+        }
+        .chart-container {
+            position: relative;
+            margin: auto;
+            height: 300px;
+            width: 100%;
+            max-width: 450px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+        .card {
+            background-color: #8FBC8F;
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .stat-number {
+            font-weight: 900;
+            font-size: 3rem;
+            color: #2E8B57;
+            line-height: 1;
+        }
+        .stat-label {
+            font-weight: 700;
+            font-size: 1.125rem;
+            margin-top: 0.5rem;
+            color: #2E8B57;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <div class="container mx-auto p-4 md:p-8 max-w-7xl">
+
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-6xl font-black text-black mb-2">La Maravilla de la Reproducción Asexual</h1>
+            <p class="text-lg md:text-xl text-gray-700">Explorando la diversidad de métodos que la naturaleza usa para crear vida sin pareja.</p>
+        </header>
+
+        <main class="space-y-16">
+
+            <section id="metodos">
+                <h2 class="text-3xl font-bold text-center mb-8 text-[#2E8B57]">Principales Métodos de Reproducción</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="card">
+                        <h3 class="text-2xl font-bold mb-2 text-black">Gemación</h3>
+                        <p class="text-gray-800 mb-4">Un nuevo organismo crece como un brote o yema en el cuerpo del progenitor y luego se desprende para vivir de forma independiente. Ocurre en la **Hydra** y el **Coral**.</p>
+                        <div class="mt-4 p-4 bg-[#556B2F] rounded-lg text-white">
+                            <h4 class="font-bold mb-2">Curiosidad de la Hydra:</h4>
+                            <p class="text-sm">¡Puede regenerar su cabeza en solo 3 días!</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h3 class="text-2xl font-bold mb-2 text-black">Fragmentación</h3>
+                        <p class="text-gray-800 mb-4">Un organismo se divide en fragmentos, y cada uno es capaz de regenerar un organismo completo y funcional. Un brazo roto de una **Estrella de mar** puede dar lugar a un nuevo individuo.</p>
+                        <div class="mt-4 p-4 bg-[#556B2F] rounded-lg text-white">
+                            <h4 class="font-bold mb-2">Curiosidad de la Estrella de mar:</h4>
+                            <p class="text-sm">Algunas especies se reproducen **solo** por este método.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h3 class="text-2xl font-bold mb-2 text-black">Bipartición</h3>
+                        <p class="text-gray-800 mb-4">Un organismo unicelular se divide en dos células hijas idénticas. Es el método más común en bacterias y protistas como la **Amoeba**.</p>
+                        <div class="mt-4 p-4 bg-[#556B2F] rounded-lg text-white">
+                            <h4 class="font-bold mb-2">Curiosidad de la Amoeba:</h4>
+                            <p class="text-sm">Se consideran biológicamente "inmortales" al no envejecer.</p>
+                        </div>
+                    </div>
+                    <div class="card md:col-span-2 lg:col-span-3">
+                        <h3 class="text-2xl font-bold mb-2 text-black text-center">Propagación por Raíces</h3>
+                        <p class="text-gray-800 mb-4 text-center">Una planta se reproduce formando nuevos brotes o árboles a partir de sus raíces. Un solo **Árbol de álamo** puede crear un bosque completo que es genéticamente idéntico.</p>
+                        <div class="mt-4 p-4 bg-[#556B2F] rounded-lg text-white text-center">
+                            <h4 class="font-bold mb-2">Dato del Álamo:</h4>
+                            <p class="text-sm">Un bosque clonal en Utah, conocido como "Pando", es el organismo más pesado del mundo con más de 6,000 toneladas.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="visualizacion">
+                <h2 class="text-3xl font-bold text-center mb-8 text-[#2E8B57]">Datos Clave de la Reproducción</h2>
+                <p class="text-center max-w-3xl mx-auto mb-10 text-gray-800">La reproducción asexual no solo crea individuos, sino que también tiene un impacto masivo en los ecosistemas, como la formación de arrecifes y bosques completos.</p>
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                    <div class="card">
+                        <h3 class="text-xl font-bold text-center mb-4 text-black">Dependencia de la Vida Marina</h3>
+                        <p class="text-sm text-center text-gray-800 mb-4">Un 25% de la vida marina depende de los arrecifes de coral formados por la gemación colonial.</p>
+                        <div class="chart-container">
+                            <canvas id="coralDependencyChart"></canvas>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h3 class="text-xl font-bold text-center mb-4 text-black">Número de Métodos en la Muestra</h3>
+                        <p class="text-sm text-center text-gray-800 mb-4">Esta barra muestra la distribución de los métodos de reproducción asexual de los ejemplos proporcionados.</p>
+                        <div class="chart-container">
+                            <canvas id="reproductionMethodsChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="dato-gigante">
+                <h2 class="text-3xl font-bold text-center mb-8 text-[#2E8B57]">Dato Impresionante</h2>
+                <div class="card text-center max-w-2xl mx-auto">
+                    <h3 class="text-2xl font-bold mb-4 text-black">El Organismo Más Pesado del Mundo</h3>
+                    <p class="text-gray-800 mb-6">El bosque clonal de álamos, un solo organismo interconectado por sus raíces, pesa:</p>
+                    <div class="stat-number">6,000</div>
+                    <p class="stat-label mt-2">toneladas</p>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="text-center mt-16 pt-8 border-t border-gray-400">
+            <p class="text-gray-600">Infografía creada para explorar la reproducción asexual.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        const wrapLabel = (label) => {
+            if (label.length > 16) {
+                const words = label.split(' ');
+                const lines = [];
+                let currentLine = '';
+                for (const word of words) {
+                    if ((currentLine + word).length > 16) {
+                        lines.push(currentLine.trim());
+                        currentLine = '';
+                    }
+                    currentLine += word + ' ';
+                }
+                lines.push(currentLine.trim());
+                return lines;
+            }
+            return label;
+        };
+        
+        const tooltipTitleCallback = (tooltipItems) => {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+                return label.join(' ');
+            }
+            return label;
+        };
+
+        const commonChartOptions = {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+                legend: {
+                    labels: {
+                        color: '#333333',
+                        font: {
+                            size: 14
+                        }
+                    }
+                },
+                tooltip: {
+                    callbacks: {
+                        title: tooltipTitleCallback
+                    }
+                }
+            }
+        };
+
+        const coralDependencyCtx = document.getElementById('coralDependencyChart').getContext('2d');
+        new Chart(coralDependencyCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Vida marina que depende del coral', 'Vida marina que no depende'],
+                datasets: [{
+                    label: 'Dependencia de Arrecifes',
+                    data: [25, 75],
+                    backgroundColor: ['#2E8B57', '#8FBC8F'],
+                    borderColor: '#FFFFFF',
+                    borderWidth: 2
+                }]
+            },
+            options: {
+                ...commonChartOptions,
+                cutout: '60%',
+            }
+        });
+
+        const reproductionMethodsCtx = document.getElementById('reproductionMethodsChart').getContext('2d');
+        new Chart(reproductionMethodsCtx, {
+            type: 'bar',
+            data: {
+                labels: ['Gemación', 'Fragmentación', 'Bipartición', 'Propagación por raíces'].map(wrapLabel),
+                datasets: [{
+                    label: 'Número de Especies por Método',
+                    data: [2, 1, 1, 1],
+                    backgroundColor: ['#556B2F', '#8FBC8F', '#2E8B57', '#556B2F'],
+                    borderColor: '#FFFFFF',
+                    borderWidth: 2,
+                    borderRadius: 5
+                }]
+            },
+            options: {
+                ...commonChartOptions,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        grid: {
+                            color: 'rgba(51, 51, 51, 0.2)'
+                        },
+                        ticks: {
+                            color: '#333333',
+                            stepSize: 1
+                        }
+                    },
+                    x: {
+                        grid: {
+                            display: false
+                        },
+                        ticks: {
+                            color: '#333333',
+                            font: {
+                                size: 12
+                            }
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
